@@ -31,7 +31,7 @@ export default function Politicas() {
               <p>
                 {/* ← EDITE AQUI */}
                 O Kaetano Antigo é uma curadoria especializada em móveis e objetos das décadas de 40, 50 e 60.
-                Adicione aqui os dados completos da sua empresa: razão social, CNPJ, endereço e e-mail de contato.
+                Kaetano Comercio de Móveis usados LTDA, CNPJ 50.571.105/0001-79, Avenida São João, 1983 - Santa Cecília, São Paulo/SP, CEP 01216-001, kaetanoantigo@gmail.com
               </p>
             </div>
 
